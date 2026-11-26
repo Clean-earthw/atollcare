@@ -8,9 +8,6 @@ AtollCare turns the phone everyone already has into the first monitor in the cha
 through three connected screens. What is captured once is never asked again. Decision support only; every clinical
 number in the demo is illustrative.
 
-Built at OxHack 2026 (theme: **Time**). Every minute the receiving team knows a patient is coming is a minute of
-preparation instead of a cold start at the door.
-
 
 ## What it does
 
